@@ -1,0 +1,18 @@
+{
+  "name": "jax",
+  "version": "1.0.0",
+  "title": "مكتبة jax للغة APL",
+  "description": "حساب تفاضلي سريع. كلمات عربية للغة APL تلف حزمة jax.",
+  "entry": "jax_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jax"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jax"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jax"
+}
